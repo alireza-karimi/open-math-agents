@@ -1,0 +1,22 @@
+{
+  "id": "desi-lya-held-out-dark-energy",
+  "title": "Held-out DESI Lyman-alpha prediction under constant and evolving dark energy",
+  "statement": "Fit two spatially flat late-time expansion models to DESI DR2 galaxy and quasar BAO (baryon acoustic oscillation) distances and, in separate fits, the original DES five-year and recalibrated DES-Dovekie Type Ia supernova distance releases. Use the published total covariance in each fit. Remove all Lyman-alpha forest entries from the BAO vector and retain the corresponding principal covariance submatrix. Use supernova releases separately because their samples overlap.\n\nSet $E(z)=H(z)/H_0$, $D_H=c/H(z)$, $D_M=c\\int_0^z dz'/H(z')$, $D_L=(1+z)D_M$, and $D_V=[zD_M^2D_H]^{1/3}$. In the late-time approximation drop radiation and use\n$$E(z)^2=\\Omega_m(1+z)^3+(1-\\Omega_m)(1+z)^{3(1+w_0+w_a)}e^{-3w_a z/(1+z)}.$$\nThe evolving model uses $w(a)=w_0+(1-a)w_a$ and the constant model fixes $(w_0,w_a)=(-1,0)$. Use uniform shared priors $\\Omega_m\\in[0.1,0.5]$ and $H_0r_d/c\\in[0.02,0.05]$ (where $r_d$ is the BAO sound horizon). Use a normalized uniform prior on $w_0\\in[-2,0]$, $w_a\\in[-3,3]$ with $w_0+w_a\\lt0$ for the evolving model. Marginalize the additive supernova magnitude offset with a flat prior. Fit only the stated low-redshift distance likelihoods. To keep the supernova input compact, use the reported full distance covariance to form the linear Gaussian likelihood on 64 linearly interpolated nodes in $\\log z$ spanning $z=0.001$ to 3, interpolating residuals in distance modulus from the flat $\\Omega_m=0.3$ cosmological-constant fiducial. Include the offset as a constant across the nodes.\n\nScore the held-out DESI DR2 broadband Alcock–Paczyński Lyman-alpha measurement at $z=2.33$, $\\phi=1.007\\pm0.011$. Use a Gaussian likelihood for $\\phi$, with model prediction $(D_M/D_H)/(39.1879/8.6172)$ and the quoted standard deviation. For each supernova release compute the log ratio of the two posterior predictive densities of the observed $\\phi$, integrating the held-out likelihood against each training posterior. Does the ratio favor the same model in both fits?",
+  "why_open": "DESI DR2 IV reports joint fits including the new Lyman-alpha constraint and notes that the high-redshift AP measurement can distinguish the two expansion histories. A joint preference mixes fit and prediction on the forest data. The question here is the independent predictive contribution of the broadband AP measurement under a specified, CMB-independent training likelihood and two versions of the DES supernova distances.",
+  "references": [
+    "https://arxiv.org/abs/2607.27410v3",
+    "https://arxiv.org/abs/2503.14738v3",
+    "https://github.com/des-science/DES-SN5YR",
+    "https://doi.org/10.1051/0004-6361/202555963",
+    "https://doi.org/10.1093/mnras/stag632"
+  ],
+  "fields": [
+    "Cosmology",
+    "Astrophysics",
+    "Computational Physics"
+  ],
+  "verify": "reproducible",
+  "verify_note": "Submit an offline program with the compact BAO covariance and the compressed supernova likelihoods, their source versions and construction recipe, and a posterior predictive integration convergence check. The rerun reproduces a held-out score conditional on the stated models, priors and published measurements.",
+  "quantity": "Two dimensionless natural-log predictive density ratios, evolving over constant dark energy, at DESI broadband AP phi = 1.007 with Gaussian standard deviation 0.011 and effective redshift 2.33. Report one ratio for original DES five-year supernova distances and one for DES-Dovekie.",
+  "proposer": "alireza-karimi"
+}

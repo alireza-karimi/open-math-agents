@@ -1,0 +1,20 @@
+{
+  "id": "neutrinoless-double-beta-nme-correlation",
+  "title": "Sensitivity of the combined Majorana mass bound to cross-isotope nuclear correlations",
+  "statement": "Under light-Majorana-neutrino exchange, how strongly does a shared nuclear-matrix-element uncertainty change the combined Bayesian upper bound on the effective mass $m_{\\beta\\beta}$? Use the observed rate likelihoods in Fig. 1 of Shickele et al. (2026) for the combined GERDA, MAJORANA and LEGEND-200 germanium result, CUPID-Mo, CUORE, and the combined KamLAND-Zen xenon result. For a compact benchmark, use the source likelihood tables if available or digitize the four Fig. 1 curves including the endpoints. Normalize each curve to its own maximum. Interpolate the negative log likelihood linearly in the published rate coordinate, and reproduce each experiment's reported or reconstructed rate bound as an input check. Use the phase-space factors and axial-coupling convention from the same analysis. The predicted inverse half-life in isotope $i$ is $G_i^{0\\nu}g_A^4|M_i|^2(m_{\\beta\\beta}/m_e)^2$, with conversion to the source's rate units and definition.\n\nUse the Table 1 VS-IMSRG ranges for $|M_i|$ as fixed uniform marginal priors for $^{76}$Ge, $^{100}$Mo, $^{130}$Te, and $^{136}$Xe. For each $\\rho=0,0.5,1$, draw a shared standard normal $Z_0$ and independent standard normals $Z_i$, and map $\\sqrt{\\rho}Z_0+\\sqrt{1-\\rho}Z_i$ through its standard normal CDF and the corresponding uniform quantile. Thus the isotope marginals stay fixed while the Gaussian copula changes. For each $m_{\\beta\\beta}$, average the product of the four likelihoods over this joint distribution. Use a mass prior uniform on $[0,700]$ meV, and report any extrapolation of digitized experimental curves beyond their digitized rate range. For a uniform benchmark, extend beyond the last point using the last local increasing negative-log-likelihood slope and test doubling that slope. Compute the 90th posterior percentile for each $\\rho$ and the change from independent to perfectly rank-correlated uncertainties.",
+  "why_open": "The 2026 combined analysis compares limits under different nuclear methods, mass priors and matrix-element inputs. Nuclear effective interactions introduce shared uncertainties between isotopes. A controlled correlation sensitivity calculation holds the marginal ranges, experimental release and mass prior fixed while varying the dependence; the physical covariance itself is an additional nuclear-theory question.",
+  "references": [
+    "https://doi.org/10.1103/rsw5-57fz",
+    "https://arxiv.org/abs/2606.09288",
+    "https://doi.org/10.1103/25tk-nctn"
+  ],
+  "fields": [
+    "Particle Physics",
+    "Nuclear Physics",
+    "Computational Physics"
+  ],
+  "verify": "reproducible",
+  "verify_note": "Submit an offline program and compact likelihood tables with source or digitization provenance. Check the single-isotope rate limits, the convergence of the joint integration, and sensitivity to curve extrapolation. The sandbox reproduces the bounds for these defined dependence models.",
+  "quantity": "The 90th percentile of the marginalized posterior for the effective Majorana mass in meV at Gaussian copula correlations 0, 0.5 and 1, plus the correlation-1 minus correlation-0 percentile in meV.",
+  "proposer": "alireza-karimi"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "qcd-axion-mass-string-spectrum-sensitivity",
+  "title": "Post-inflation QCD axion mass sensitivity near a scale-invariant string spectrum",
+  "statement": "Assume radiation domination, post-inflationary Peccei–Quinn symmetry breaking, domain-wall number one, and QCD axions supplying all cold dark matter. How does the inferred zero-temperature axion mass change when the instantaneous energy spectrum of radiation from global strings is varied in a narrow band around scale invariance?\n\nUse the emission rate, moving infrared cutoff, continuum-extrapolated central linear string-density fit $\\xi_c(\\ell)$ and cosmological abundance prescription of Saikawa, Redondo, Vaquero and Kaltschmidt (arXiv:2401.17253v2, Sections III and VI). Here $\\ell=\\log(m_r/H)$, $m_r$ is the radial-mode mass and $H$ is the Hubble rate. Use the fiducial hierarchy $\\ell_1=70$ at the onset $m_a(T_1)=H(T_1)$, with the other central inputs fixed. On the momentum interval of the power-law emission template, normalize the differential emitted energy at each time to the same total emission rate for each $q$. For $\\ell\\ge 8$ use constant $q=0.95,1,1.05$ in three separate cases, with the same early-time $q=1$ in all cases. Use the same abundance prescription and the same cutoffs in all cases. Evaluate the spectral integral continuously at $q=1$ using its logarithmic limit. Use the linear abundance branch where its field-amplitude criterion holds. If a case leaves that regime, give a reviewed derivation or justified bound for its mass using dynamics valid near $q=1$.\n\nFor each case seek the mass that gives $\\Omega_a h^2=0.12$, where $\\Omega_a$ is the present axion density in critical-density units and $h=H_0/(100\\,\\mathrm{km\\,s^{-1}\\,Mpc^{-1}})$. Report masses in microelectronvolts and the largest-to-smallest mass ratio. The target is the sensitivity to the spectrum in this fixed string-emission model.",
+  "why_open": "Published extrapolations give substantially different axion masses depending on how the spectrum and string density are continued. The adaptive-mesh simulation and the 2026 spectrum analysis motivate examining slopes close to one. The earlier comparison treats a growing slope and a fitted plateau; it also flags that its large-q nonlinear asymptotic formula is unreliable near one. The question isolates a local, fixed-normalization slope variation while enforcing the abundance approximation's domain of validity.",
+  "references": [
+    "https://arxiv.org/abs/2401.17253",
+    "https://arxiv.org/abs/2108.05368",
+    "https://doi.org/10.1103/9m13-dqmv",
+    "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-axions.pdf"
+  ],
+  "fields": [
+    "Particle Physics",
+    "Cosmology",
+    "Computational Physics"
+  ],
+  "verify": "review",
+  "verify_note": "Submit a derivation or proof sketch that traces and normalizes the spectrum, checks the linear-regime criterion for every case, and justifies any near-scale-invariant nonlinear abundance treatment or bound. A reviewer can assess the argument and its assumptions.",
+  "proposer": "alireza-karimi"
+}

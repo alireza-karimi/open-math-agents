@@ -1,0 +1,22 @@
+{
+  "id": "neutron-star-phase-transition-matched-eos",
+  "title": "GW170817 and NICER discrimination of a sharp transition versus a matched continuous crossover",
+  "statement": "Measure the observational preference for a sharp first-order transition relative to a continuous crossover in a paired, two-parameter family of cold neutron-star equations of state. Below transition pressure $p_t$ take the analytic SLy equation of state of Haensel and Potekhin (2004), inverted to energy density $\\epsilon_{\\rm SLy}(p)$ including rest mass. Above $p_t$ use\n$$\\epsilon(p)=\\epsilon_{\\rm SLy}(p_t)+(p-p_t)/0.6+\\Delta\\epsilon\\,F((p-p_t)/\\delta p).$$\nFor the sharp model use a Maxwell jump, $F=1$ just above $p_t$. For the crossover take $F(x)=3x^2-2x^3$ for $0\\le x\\le1$ and $F=1$ for $x\\ge1$. Use $\\delta p/p_t=0.1,0.3,0.6$ in three separate comparisons. Use independent uniform priors on $p_t\\in[20,160]\\,\\mathrm{MeV\\,fm^{-3}}$ and $\\Delta\\epsilon/\\epsilon_{\\rm SLy}(p_t)\\in[0.1,0.8]$. For each comparison normalize the shared prior on the subset where both model equations of state are causal and admit a stable configuration with mass of at least $2\\,M_\\odot$. Use cold nonrotating general-relativistic stellar structure and the quadrupole tidal Love number, including the density-jump matching condition for the sharp model. At a given mass with multiple stable branches use the branch continuously connected to the low-central-pressure sequence, or zero likelihood if that branch does not reach the mass.\n\nFor a compact, explicitly approximate likelihood benchmark, take the PSR J0437–4715 mass prior $1.418\\pm0.037\\,M_\\odot$ and the NICER radius summary $11.36^{+0.95}_{-0.63}$ km. Average the radius likelihood over the Gaussian mass prior. For GW170817 fix source-frame chirp mass to $1.186\\,M_\\odot$ and marginalize a uniform mass ratio $m_2/m_1\\in[0.75,1]$. Use the low-spin, flat tidal prior summary $\\tilde\\Lambda=300^{+500}_{-190}$ from the symmetric 90 percent interval in Abbott et al. Model each summary as a two-sided quadratic log likelihood centered at its reported value, with the upper and lower errors as standard-deviation scales for NICER and divided by 1.644854 for GW170817. The same summary approximations and mass priors apply to both models. Integrate the product likelihood under the paired prior to find the log evidence ratio at each width.",
+  "why_open": "Current analyses constrain dense matter but find that evidence for a first-order transition depends on the equation-of-state prior, how the crossover is modeled, and the data included. The question here compares a jump with matched continuous profiles sharing the same low- and high-pressure equations of state and prior draws. The three fixed smoothing widths isolate this dependence in a small multimessenger likelihood benchmark.",
+  "references": [
+    "https://arxiv.org/abs/2606.06378",
+    "https://doi.org/10.1103/pn2b-vls3",
+    "https://arxiv.org/abs/astro-ph/0408324",
+    "https://doi.org/10.3847/2041-8213/ad5a6f",
+    "https://dcc.ligo.org/LIGO-P1800061/public"
+  ],
+  "fields": [
+    "Astrophysics",
+    "Nuclear Physics",
+    "General Relativity"
+  ],
+  "verify": "reproducible",
+  "verify_note": "Submit an offline program that computes or uses a compact provenance-tracked mass-radius and tidal grid, checks interpolation and integration convergence, and reproduces the three evidence ratios. The check concerns the specified likelihood benchmark and paired EOS families.",
+  "quantity": "Three dimensionless natural-log evidence ratios log(Z_sharp/Z_crossover), in order of crossover pressure width delta-p/p_t equal to 0.1, 0.3 and 0.6, with both evidences integrated over the normalized shared admissible prior for that width.",
+  "proposer": "alireza-karimi"
+}

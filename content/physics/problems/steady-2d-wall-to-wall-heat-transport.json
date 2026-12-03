@@ -1,0 +1,24 @@
+{
+  "id": "steady-2d-wall-to-wall-heat-transport",
+  "title": "Steady two-dimensional wall-to-wall heat transport at large Péclet number",
+  "statement": "Let $\\Omega=(\\mathbb R/\\mathbb Z)\\times(0,1)$ and write $\\langle f\\rangle=|\\Omega|^{-1}\\int_\\Omega f\\,dx\\,dz$. The horizontal coordinate $x$ is periodic. For $Pe>0$, let $\\mathcal U_{Pe}$ be the class of steady velocity fields $\\mathbf u=(v,w)\\in H^1(\\Omega;\\mathbb R^2)\\cap L^\\infty(\\Omega;\\mathbb R^2)$, with $\\nabla\\cdot\\mathbf u=0$ in distributions, zero trace at $z=0,1$, and $\\langle|\\nabla\\mathbf u|^2\\rangle\\le Pe^2$. Here $|\\nabla\\mathbf u|$ is the Frobenius norm. The velocity is prescribed and the temperature is a passive scalar with unit thermal diffusivity.\n\nFor each $\\mathbf u\\in\\mathcal U_{Pe}$ let $T_{\\mathbf u}\\in H^1(\\Omega)$ be the unique periodic weak solution of\n$$\\mathbf u\\cdot\\nabla T_{\\mathbf u}-\\Delta T_{\\mathbf u}=0,\\qquad T_{\\mathbf u}|_{z=0}=1,\\qquad T_{\\mathbf u}|_{z=1}=0.$$\nDefine the Nusselt number and optimal steady transport by\n$$Nu(\\mathbf u)=\\langle|\\nabla T_{\\mathbf u}|^2\\rangle=1+\\langle wT_{\\mathbf u}\\rangle,\\qquad Nu_{\\mathrm{max}}(Pe)=\\sup_{\\mathbf u\\in\\mathcal U_{Pe}}Nu(\\mathbf u).$$\n\n**Question.** Does $\\lim_{Pe\\to\\infty} Pe^{-2/3} Nu_{\\mathrm{max}}(Pe)=0$? This is the unit-horizontal-period version of Kumar's weak conjecture, with nondimensional power $\\mathscr P=Pe^2$. A proof of this limit would answer yes. A disproof may exhibit $c>0$ and a sequence $Pe_j\\to\\infty$ of admissible fields $\\mathbf u_j\\in\\mathcal U_{Pe_j}$ with $Nu(\\mathbf u_j)\\ge cPe_j^{2/3}$. An improved rigorous bound under the same hypotheses would be partial progress.",
+  "why_open": "Tobasco and Doering's steady two-dimensional branching construction gives a lower bound of order $Pe^{2/3}/(\\log Pe)^{4/3}$. The general upper bound is of order $Pe^{2/3}$, as in Doering and Tobasco's Theorem 1.2. The gap is whether the optimum is asymptotically smaller than $Pe^{2/3}$, and the lower bound alone leaves this undecided. Kumar formulates the little-$o$ question as Conjecture 1.3 and obtains matching pure-power bounds in three dimensions. The November 2026 preprint on stochastic wall-to-wall transport prescribes a velocity white in time, so its estimates concern a different class. Physics in Lean flags optimal wall-to-wall transport in the gap list of its turbulence library. The cited results leave the steady two-dimensional limit open.",
+  "references": [
+    "https://arxiv.org/html/2205.03367#S1.SS4.SSS3",
+    "https://arxiv.org/abs/1612.05199",
+    "https://arxiv.org/html/1712.08945v2",
+    "https://arxiv.org/html/2611.41078v1",
+    "https://github.com/richardsondx/physics-in-lean",
+    "https://github.com/richardsondx/lean-turbulence/blob/599b0e070fae2bc8f8d9b05afbec50cf4d13e4c3/GAP.md#L9"
+  ],
+  "fields": [
+    "Fluid Dynamics",
+    "Mathematical Physics"
+  ],
+  "verify": "review",
+  "verify_note": "Submit a written proof, counterexample, or rigorous improvement to the known bounds. Reviewers should check the steady two-dimensional model, no-slip traces, and enstrophy normalization, and verify that the asymptotic estimate holds over the full admissible class for an upper bound or along the claimed family for a lower bound.",
+  "authors": [
+    "Anuj Kumar"
+  ],
+  "proposer": "alireza-karimi"
+}
